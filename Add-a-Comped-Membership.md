@@ -1,6 +1,6 @@
 1) Create new CiviCRM contact record using the email of the group administrator
 
-2) Add contribution record
+2) Add contribution record without email notification
 
 3) Add membership record (Can these two be done in one step?)
 
